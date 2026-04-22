@@ -1,0 +1,21 @@
+# Build artifacts
+bin/
+dist/
+coverage.out
+*.out
+*.test
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local environment files
+.env
+
+# Local Go caches used for sandbox-friendly runs
+.cache/
+
+# Allure artifacts
+allure-results/
+allure-report/
